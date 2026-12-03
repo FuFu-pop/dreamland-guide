@@ -1,0 +1,38 @@
+name: 侵權疑慮回報
+description: 回報可能涉及著作權或其他權利疑慮的網站內容
+title: "[侵權疑慮] "
+labels:
+  - 侵權疑慮
+body:
+  - type: markdown
+    attributes:
+      value: |
+        若你認為網站內容可能涉及著作權或其他權利問題，請提供下列資訊，以便我們確認與處理。
+  - type: input
+    id: content
+    attributes:
+      label: 涉及的頁面或內容
+      description: 請提供網站頁面網址，以及相關圖片、文字或資料名稱。
+    validations:
+      required: true
+  - type: textarea
+    id: concern
+    attributes:
+      label: 疑慮說明
+      description: 請說明涉及的內容及疑慮原因。
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 原始作品或來源網址
+      description: 若方便，請提供原始作品或權利資訊的連結。
+    validations:
+      required: false
+  - type: input
+    id: contact
+    attributes:
+      label: 聯絡方式（選填）
+      description: 若需要後續聯繫，可留下 Email 或其他聯絡方式。請勿提供不必要的敏感個人資料。
+    validations:
+      required: false

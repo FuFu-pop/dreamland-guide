@@ -1,0 +1,39 @@
+@import "./global.css";
+@import "./layout.css";
+@import "./Home.css";
+@import "./tools.css";
+@import "./activity.css";
+@import "./challenge.css";
+@import "./common.css";
+@import './character-tags.css';
+
+/* ===== 桌面版：統一所有頁面的內容寬度 ===== */
+
+@media (min-width: 761px) {
+
+    .character-detail-page,
+    .character-page,
+    .pool-search-page,
+    .pool-search-detail-header {
+        max-width: none !important;
+        width: 100%;
+    }
+}
+
+.thanks-section {
+    margin-bottom: 30px;
+}
+
+.thanks-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 24px;
+    padding: 4px 2px;
+}
+
+.thanks-list p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+}

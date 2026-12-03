@@ -1,0 +1,43 @@
+name: 資料錯誤回報
+description: 回報角色、活動、數值或其他遊戲資料錯誤
+title: "[資料錯誤] "
+labels:
+  - 資料錯誤
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感謝協助維護夢樂園資料站！請盡量提供明確資訊，方便確認與修正。
+  - type: input
+    id: page
+    attributes:
+      label: 發生問題的頁面
+      description: 例如：角色資料、活動中心、計算工具
+      placeholder: 請填寫頁面名稱
+    validations:
+      required: true
+  - type: input
+    id: item
+    attributes:
+      label: 涉及的角色、活動或資料
+      placeholder: 請填寫名稱
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: 錯誤內容與正確資訊
+      description: 請描述目前顯示的錯誤，以及你認為正確的內容。
+      placeholder: |
+        目前內容：
+        正確內容：
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 參考來源或截圖
+      description: 可貼上官方公告、資料來源連結，或補充截圖說明。
+      placeholder: 可留空
+    validations:
+      required: false

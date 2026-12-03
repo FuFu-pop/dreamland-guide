@@ -1,0 +1,42 @@
+name: 其他問題
+description: 回報網站使用問題或提出其他意見
+title: "[其他問題] "
+labels:
+  - 其他問題
+body:
+  - type: markdown
+    attributes:
+      value: |
+        如果不屬於資料錯誤或功能建議，請使用這份表單。
+  - type: dropdown
+    id: category
+    attributes:
+      label: 問題類型
+      options:
+        - 網站無法正常使用
+        - 操作方式詢問
+        - 顯示或排版問題
+        - 其他意見
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: 發生問題的頁面
+      placeholder: 例如：首頁、活動中心、角色資料
+    validations:
+      required: false
+  - type: textarea
+    id: details
+    attributes:
+      label: 問題或意見內容
+      description: 請描述遇到的情況；若有錯誤訊息，也請一併提供。
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: 截圖或其他補充
+      description: 可貼上圖片連結或補充資訊。
+    validations:
+      required: false

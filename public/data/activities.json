@@ -1,0 +1,2093 @@
+{
+  "success": true,
+  "updatedAt": "2026-12-02T06:51:42.879Z",
+  "count": 130,
+  "events": [
+    {
+      "id": "馬戲團魅影_2023-08-16",
+      "cnStartDate": "2023-08-16",
+      "startDate": "2025/10/29",
+      "endDate": "2025/11/12",
+      "dateText": "2025/10/29~2025/11/12",
+      "rerun": "非復刻",
+      "name": "馬戲團魅影",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/8bed31dd706a0f37e1716a3268b2d059531c5da7800d5954def242363f473a8a.jpg",
+        "pool2": "data/images/ca6337b1791a4f61c925c334966dcbc96c4c2e5b40ef92c42b54c8cad70356e9.jpg",
+        "freeCharacter": "data/images/92d07fed1cc45b96b21b507c59f08f3725c80c3cec090739a8603365263ccb85.jpg",
+        "ssr": "data/images/7c38d6b2e81068a6febb673349a92b44187734bb56fb262c245f06ee3351ab0f.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "輕曳的砂礫_2023-08-30",
+      "cnStartDate": "2023-08-30",
+      "startDate": "2025/11/12",
+      "endDate": "2025/11/26",
+      "dateText": "2025/11/12~2025/11/26",
+      "rerun": "不復刻",
+      "name": "輕曳的砂礫",
+      "type": "主線劇情",
+      "images": {
+        "pool1": "data/images/0bdc4b9c08a0efb97adff53959d4e13a478526368b0dba05c07f6afb162a1971.jpg",
+        "pool2": "data/images/9d2d8598caae0d3e957d720a6bf71cf9abbc32b7151491a3d3382949f0cedccf.jpg",
+        "ssr": "data/images/2d9a76ff51b47ba0dfc869808b62fe781f930e35bc69c0dc95361e283a174527.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "夜鶯邀約-午夜的朦朧會談_2023-09-06",
+      "cnStartDate": "2023-09-06",
+      "startDate": "2025/11/19",
+      "endDate": "2025/12/03",
+      "dateText": "2025/11/19~2025/12/03",
+      "rerun": "非復刻",
+      "name": "夜鶯邀約\n午夜的朦朧會談",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/8d0090809458476a6199864faec3fbee487c6da03c8fe7b71bb63601611155f2.jpg",
+        "pool2": "data/images/bc2d52850873ba629896e9a188989f6f2a6783c937865aee0d388244b33612b8.jpg",
+        "freeCharacter": "data/images/b11ee90a667f2868cceccf1c0f667bac3eb62bbbb32a1655e81b5b6252246d54.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "初夏！-黃金沙灘與水上樂園_2023-09-20",
+      "cnStartDate": "2023-09-20",
+      "startDate": "2025/12/03",
+      "endDate": "2025/12/17",
+      "dateText": "2025/12/03~2025/12/17",
+      "rerun": "非復刻",
+      "name": "初夏！\n黃金沙灘與水上樂園",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/408675a019ffd79b760993b2e044fa0117c1d2a0cf14132853311ba2305bd244.jpg",
+        "pool2": "data/images/a7a9a84ed56b35712891e4b6148b85d8cae6896f7f097c39a51854344bcf711d.jpg",
+        "freeCharacter": "data/images/8c1b91a23849c07000a839cb9cf37da131238af649dfb9b7dae93c8c3461c4a4.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "盛夏！-湛藍海岸與水槍激戰_2023-10-04",
+      "cnStartDate": "2023-10-04",
+      "startDate": "2025/12/17",
+      "endDate": "2025/12/31",
+      "dateText": "2025/12/17~2025/12/31",
+      "rerun": "非復刻",
+      "name": "盛夏！\n湛藍海岸與水槍激戰",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/941cdfd9d85339b41fca04fed976999d7bcadf7994019493efa7ac1238a2bb21.jpg",
+        "pool2": "data/images/5804f383da416e9f1de0da9d7c500f738ff38cad49a770700f206ba02aa98c79.jpg",
+        "freeCharacter": "data/images/899d4375277ca4ca30871045451df210636ce5413a2a58bb77c5b08228cbd6bb.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "特別邀約-可可迪_2023-10-18",
+      "cnStartDate": "2023-10-18",
+      "startDate": "2025/12/24",
+      "endDate": "2026/01/07",
+      "dateText": "2025/12/24~2026/01/07",
+      "rerun": "非復刻",
+      "name": "特別邀約\n可可迪",
+      "type": "特別邀約",
+      "images": {
+        "freeCharacter": "data/images/f414a3f895eb0c3458081e98cb7bfea40f1e39ddef71d32d0acafe7e6a6adeb5.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "聚光燈下的懸案_2023-10-25",
+      "cnStartDate": "2023-10-25",
+      "startDate": "2025/12/31",
+      "endDate": "2026/01/14",
+      "dateText": "2025/12/31~2026/01/14",
+      "rerun": "非復刻",
+      "name": "聚光燈下的懸案",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/901b2724100c3371b9bb64b351c88075809803fbec6a7acf521008a5060b1fe8.jpg",
+        "pool2": "data/images/84d3f4384c8c52b2e848f00d21ce3722dd2d232ee6496b6384824d277557b2d1.jpg",
+        "freeCharacter": "data/images/361c89a0ccd6803443eec3e9e911d6cc1d3711a1cd7572d6ab73515121663b65.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "深淵的獄火_2023-11-15",
+      "cnStartDate": "2023-11-15",
+      "startDate": "2026/01/14",
+      "endDate": "2026/01/28",
+      "dateText": "2026/01/14~2026/01/28",
+      "rerun": "不復刻",
+      "name": "深淵的獄火",
+      "type": "主線劇情",
+      "images": {
+        "pool1": "data/images/f0e856e6c2a5d63fe2f7cb09d3602897b4300823f960c1d348d973034e1bf814.jpg",
+        "pool2": "data/images/8d592a0c07cb4280fec5e833e576b339404c0561b99815e99fdafa668237b5ab.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "特別邀約-京彥_2023-11-22",
+      "cnStartDate": "2023-11-22",
+      "startDate": "2026/01/14",
+      "endDate": "2026/01/28",
+      "dateText": "2026/01/14~2026/01/28",
+      "rerun": "非復刻",
+      "name": "特別邀約\n京彥",
+      "type": "特別邀約",
+      "images": {
+        "freeCharacter": "data/images/23ef99c8a02e2e9e8fb632adc54c9c67ecc0e1d854abc3f433d002ea07d208cb.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "夜鶯邀約-雨夜的特別營業_2023-11-29",
+      "cnStartDate": "2023-11-29",
+      "startDate": "2026/01/21",
+      "endDate": "2026/02/04",
+      "dateText": "2026/01/21~2026/02/04",
+      "rerun": "非復刻",
+      "name": "夜鶯邀約\n雨夜的特別營業",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/98dc2575891e2589519789c11d54e44d28d808d257f80915a971f685b60bfa1f.jpg",
+        "pool2": "data/images/d292435ffc3b12030ab617bf40f8ab39f7fc07d24162e29c3387878d3bbc1d6d.jpg",
+        "freeCharacter": "data/images/c8e293744899d33597c2a908bfbeaee5121fd8cd525997bc262a8c8b62a34924.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "冥府的渡船_2023-12-20",
+      "cnStartDate": "2023-12-20",
+      "startDate": "2026/02/04",
+      "endDate": "2026/02/18",
+      "dateText": "2026/02/04~2026/02/18",
+      "rerun": "非復刻",
+      "name": "冥府的渡船",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/1bdd647afa069b88cf88e99cb299e6b5432ffcb1d1b3ab5c5b9bdba0d6531cf2.jpg",
+        "pool2": "data/images/5029dff66992cfb2f26b4f08eb3902d66fa5b1a50c100db6602c3670c453df4c.jpg",
+        "freeCharacter": "data/images/2ae5f669c595f926d903706152066a4f1b461bd6e6a504b7e461aab7f72e1347.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "風雪中的-溫泉鄉_2024-01-10",
+      "cnStartDate": "2024-01-10",
+      "startDate": "2026/02/18",
+      "endDate": "2026/03/04",
+      "dateText": "2026/02/18~2026/03/04",
+      "rerun": "非復刻",
+      "name": "風雪中的\n溫泉鄉",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/442b13d92292e5d9ef851ac37076f0575722cca46ca5bff8bee16a59d2d3b46c.jpg",
+        "pool2": "data/images/f34d793f7bf812e7254e80fba93d35d91215baa1b548f1a52426201a768539c6.jpg",
+        "freeCharacter": "data/images/e7bca423523f2591aa826ccfeb5081ee4a367e63b4be0588190a4e90b8bf1200.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "特別邀約-斯絨_2024-01-24",
+      "cnStartDate": "2024-01-24",
+      "startDate": "2026/02/25",
+      "endDate": "2026/03/11",
+      "dateText": "2026/02/25~2026/03/11",
+      "rerun": "非復刻",
+      "name": "特別邀約\n斯絨",
+      "type": "特別邀約",
+      "images": {
+        "freeCharacter": "data/images/01efe7e9881c8d1c9409fe5e5a6554f410cbedf646b35360aeaeeb3db9b0c071.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "冬日的花車大遊行_2024-01-31",
+      "cnStartDate": "2024-01-31",
+      "startDate": "2026/03/04",
+      "endDate": "2026/03/18",
+      "dateText": "2026/03/04~2026/03/18",
+      "rerun": "非復刻",
+      "name": "冬日的花車大遊行",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/b09b1cd88bb16829e6c1b7426ac97b9214f75c3392e8d65efc081f86e6515cc3.jpg",
+        "pool2": "data/images/8c339a5c4f2c89add8573d9cff30e1d430b8344b226915b040ca6dc9ebb2e792.jpg",
+        "freeCharacter": "data/images/d0ff357d54a785f0fb90caa3a0dc99f712eab61a845d7772a754b876987bbc50.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "權杖的棺匣_2024-02-28",
+      "cnStartDate": "2024-02-28",
+      "startDate": "2026/03/18",
+      "endDate": "2026/04/01",
+      "dateText": "2026/03/18~2026/04/01",
+      "rerun": "非復刻",
+      "name": "權杖的棺匣",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/de63fec340f15b455613e2c3719184031379fb8eff92cb225a0a4dffef3bfe51.jpg",
+        "freeCharacter": "data/images/c2ede9516132634d8b837c689b70f5b436afe0abad9427b6c33045f5f37c5181.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "青草牧場_2024-03-20",
+      "cnStartDate": "2024-03-20",
+      "startDate": "2026/04/01",
+      "endDate": "2026/04/15",
+      "dateText": "2026/04/01~2026/04/15",
+      "rerun": "非復刻",
+      "name": "青草牧場",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/8e764be8dc80df79d7159690da029656f5fa28dc18e3da604b253b72f59bbbbf.jpg",
+        "pool2": "data/images/90400355a98b13d2f7aac45c245e8e28a43a3076cd8f5da74c1f3d64d237478b.jpg",
+        "freeCharacter": "data/images/20b45eca697749d7e82c36a1c13e99d0bc197fd3b92c8dd97b37f24e6c880abb.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "馬戲團魅影_2024-04-10",
+      "cnStartDate": "2024-04-10",
+      "startDate": "2026/04/15",
+      "endDate": "2026/04/22",
+      "dateText": "2026/04/15~2026/04/22",
+      "rerun": "復刻",
+      "name": "馬戲團魅影",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/8bed31dd706a0f37e1716a3268b2d059531c5da7800d5954def242363f473a8a.jpg",
+        "pool2": "data/images/ca6337b1791a4f61c925c334966dcbc96c4c2e5b40ef92c42b54c8cad70356e9.jpg",
+        "freeCharacter": "data/images/92d07fed1cc45b96b21b507c59f08f3725c80c3cec090739a8603365263ccb85.jpg",
+        "ssr": "data/images/7c38d6b2e81068a6febb673349a92b44187734bb56fb262c245f06ee3351ab0f.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "夜鶯邀約-月夜的微醺夢鄉_2024-04-17",
+      "cnStartDate": "2024-04-17",
+      "startDate": "2026/04/22",
+      "endDate": "2026/05/06",
+      "dateText": "2026/04/22~2026/05/06",
+      "rerun": "非復刻",
+      "name": "夜鶯邀約\n月夜的微醺夢鄉",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/a05aad9278f4bb27179a288c0c31972501b1b0580d2ddd180c0c1987f24affb4.jpg",
+        "pool2": "data/images/c5ce731b83deec20d720151eae82b534cf4c49527483e2c0c40e054adae88175.jpg",
+        "freeCharacter": "data/images/40a7209115a9ae4908ba5dc435341bfc88276502353159f22db72e61c0f5f779.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "夜鶯邀約-午夜的朦朧會談_2024-05-08",
+      "cnStartDate": "2024-05-08",
+      "startDate": "2026/05/06",
+      "endDate": "2026/05/13",
+      "dateText": "2026/05/06~2026/05/13",
+      "rerun": "復刻",
+      "name": "夜鶯邀約\n午夜的朦朧會談",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/8d0090809458476a6199864faec3fbee487c6da03c8fe7b71bb63601611155f2.jpg",
+        "pool2": "data/images/bc2d52850873ba629896e9a188989f6f2a6783c937865aee0d388244b33612b8.jpg",
+        "freeCharacter": "data/images/b11ee90a667f2868cceccf1c0f667bac3eb62bbbb32a1655e81b5b6252246d54.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "滿月的鬼謠_2024-05-15",
+      "cnStartDate": "2024-05-15",
+      "startDate": "2026/05/13",
+      "endDate": "2026/05/27",
+      "dateText": "2026/05/13~2026/05/27",
+      "rerun": "非復刻",
+      "name": "滿月的鬼謠",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/b8b24ea67b73da31fdff4168a12ce03e0bdceb91792113da56847953f99360ba.jpg",
+        "freeCharacter": "data/images/0b50b36ecc1d0d9aa46c93a6fbc86eee8bdce4ac5c070b5e0cb7aa3e72ef0ec1.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "初夏！-黃金沙灘與水上樂園_2024-06-05",
+      "cnStartDate": "2024-06-05",
+      "startDate": "2026/05/27",
+      "endDate": "2026/06/03",
+      "dateText": "2026/05/27~2026/06/03",
+      "rerun": "復刻",
+      "name": "初夏！\n黃金沙灘與水上樂園",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/408675a019ffd79b760993b2e044fa0117c1d2a0cf14132853311ba2305bd244.jpg",
+        "pool2": "data/images/a7a9a84ed56b35712891e4b6148b85d8cae6896f7f097c39a51854344bcf711d.jpg",
+        "freeCharacter": "data/images/8c1b91a23849c07000a839cb9cf37da131238af649dfb9b7dae93c8c3461c4a4.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "學院的試卷風暴_2024-06-12",
+      "cnStartDate": "2024-06-12",
+      "startDate": "2026/06/03",
+      "endDate": "2026/06/17",
+      "dateText": "2026/06/03~2026/06/17",
+      "rerun": "非復刻",
+      "name": "學院的試卷風暴",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/f645680acfe6f94ff571232a9f7435dd4167ecc5c5358c39d75e422dd4449bb6.jpg",
+        "pool2": "data/images/d88ef85feaa91b9dcd3f39e086d4a0d2a4f9c706a88d90edab6d36ddbb87c008.jpg",
+        "freeCharacter": "data/images/9ff5cd5a05986a9655677f2501d6936aab1152c7eebe01d9c0a4c634b2c0c98f.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-雷塞爾_2024-06-26",
+      "cnStartDate": "2024-06-26",
+      "startDate": "2026/06/17",
+      "endDate": "2026/06/24",
+      "dateText": "2026/06/17~2026/06/24",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n雷塞爾",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/395baaa8494594d7ef87fbed943cb5da63e557b98e00a17d6a33461795c3452d.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "盛夏！-湛藍海岸與水槍激戰_2024-07-03",
+      "cnStartDate": "2024-07-03",
+      "startDate": "2026/06/24",
+      "endDate": "2026/07/01",
+      "dateText": "2026/06/24~2026/07/01",
+      "rerun": "復刻",
+      "name": "盛夏！\n湛藍海岸與水槍激戰",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/941cdfd9d85339b41fca04fed976999d7bcadf7994019493efa7ac1238a2bb21.jpg",
+        "pool2": "data/images/5804f383da416e9f1de0da9d7c500f738ff38cad49a770700f206ba02aa98c79.jpg",
+        "freeCharacter": "data/images/899d4375277ca4ca30871045451df210636ce5413a2a58bb77c5b08228cbd6bb.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-沙菲_2024-07-10",
+      "cnStartDate": "2024-07-10",
+      "startDate": "2026/07/01",
+      "endDate": "2026/07/08",
+      "dateText": "2026/07/01~2026/07/08",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n沙菲",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/deb1bd79b9970c6a90fc3fde3fe65ab0694e724cbfc8dec1ef0aa92d76478f1e.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "星辰的高塔_2024-07-24",
+      "cnStartDate": "2024-07-24",
+      "startDate": "2026/07/08",
+      "endDate": "2026/07/22",
+      "dateText": "2026/07/08~2026/07/22",
+      "rerun": "不復刻",
+      "name": "星辰的高塔",
+      "type": "主線劇情",
+      "images": {
+        "pool1": "data/images/6d39422dd5ef8aeaad18b23d7e4cf0ba96f80bc74353ec4947375a0aa15cc2ae.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-默狄厄_2024-07-31",
+      "cnStartDate": "2024-07-31",
+      "startDate": "2026/07/15",
+      "endDate": "2026/07/22",
+      "dateText": "2026/07/15~2026/07/22",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n默狄厄",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/327be886ce9ee0d60fd1fcddf7a44f72076b60956c18847da384d3d5e9820b8b.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "驚奇！-熱帶海島與竊竊私語_2024-08-07",
+      "cnStartDate": "2024-08-07",
+      "startDate": "2026/07/22",
+      "endDate": "2026/08/05",
+      "dateText": "2026/07/22~2026/08/05",
+      "rerun": "非復刻",
+      "name": "驚奇！\n熱帶海島與竊竊私語",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/5e11fc3a47146dfaef5d655ee2537efb3c1e044f9a974f872f814f38b30514af.jpg",
+        "pool2": "data/images/dfa113c283a63f43f6623fa7e621824b922c941cc1ca9f5f087d7946eae0c322.jpg",
+        "freeCharacter": "data/images/637c108a9308d09a0870cd4db7d26f849bc17d6631a82ede28f04ced6fc5e604.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "聚光燈下的懸案_2024-08-21",
+      "cnStartDate": "2024-08-21",
+      "startDate": "2026/08/05",
+      "endDate": "2026/08/12",
+      "dateText": "2026/08/05~2026/08/12",
+      "rerun": "復刻",
+      "name": "聚光燈下的懸案",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/901b2724100c3371b9bb64b351c88075809803fbec6a7acf521008a5060b1fe8.jpg",
+        "pool2": "data/images/84d3f4384c8c52b2e848f00d21ce3722dd2d232ee6496b6384824d277557b2d1.jpg",
+        "freeCharacter": "data/images/361c89a0ccd6803443eec3e9e911d6cc1d3711a1cd7572d6ab73515121663b65.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-奇琪蒂_2024-08-28",
+      "cnStartDate": "2024-08-28",
+      "startDate": "2026/08/12",
+      "endDate": "2026/08/19",
+      "dateText": "2026/08/12~2026/08/19",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n奇琪蒂",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/c7c83d371fef9a68518a5d89e69dd4fff21119d1c8e5f9b2d002c139ea9f3d42.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "夜鶯邀約-幻夜的熱沙盛夏_2024-09-11",
+      "cnStartDate": "2024-09-11",
+      "startDate": "2026/08/19",
+      "endDate": "2026/09/02",
+      "dateText": "2026/08/19~2026/09/02",
+      "rerun": "非復刻",
+      "name": "夜鶯邀約\n幻夜的熱沙盛夏",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/782372ad77f2e3d69800966c1e6be9fdee0eced8ca3bd2ed67e92528fa677308.jpg",
+        "pool2": "data/images/32e7cce073af3c39dae6ebc46a10bfda578d0fb28d912da48f2fcb8c311555ae.jpg",
+        "freeCharacter": "data/images/ae78134a230e738901db9005b709f827104729151fc2eb0405ee426249fff74d.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-伊斯雷爾_2024-09-25",
+      "cnStartDate": "2024-09-25",
+      "startDate": "2026/09/02",
+      "endDate": "2026/09/09",
+      "dateText": "2026/09/02~2026/09/09",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n伊斯雷爾",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/718c291b8abebb8094d975fcd7c35e46d776804d1ec0a09beb905cf14a47d690.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "夜鶯邀約-雨夜的特別營業_2024-10-02",
+      "cnStartDate": "2024-10-02",
+      "startDate": "2026/09/09",
+      "endDate": "2026/09/16",
+      "dateText": "2026/09/09~2026/09/16",
+      "rerun": "復刻",
+      "name": "夜鶯邀約\n雨夜的特別營業",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/98dc2575891e2589519789c11d54e44d28d808d257f80915a971f685b60bfa1f.jpg",
+        "pool2": "data/images/d292435ffc3b12030ab617bf40f8ab39f7fc07d24162e29c3387878d3bbc1d6d.jpg",
+        "freeCharacter": "data/images/c8e293744899d33597c2a908bfbeaee5121fd8cd525997bc262a8c8b62a34924.jpg",
+        "carriage": "data/images/a658e628e4d4d447ce40ea510d9edbb77c0302e58a6d68057430430dc5defb91.png"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-獠夜[妖魎驚魂]_2024-10-09",
+      "cnStartDate": "2024-10-09",
+      "startDate": "2026/09/16",
+      "endDate": "2026/09/23",
+      "dateText": "2026/09/16~2026/09/23",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n獠夜[妖魎驚魂]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/b3c7698a5524f3834b2bb5a842afb0630e48fb288e65ee2a56560aaef049ecce.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "玻利西亞的寶石_2024-10-23",
+      "cnStartDate": "2024-10-23",
+      "startDate": "2026/09/23",
+      "endDate": "2026/10/07",
+      "dateText": "2026/09/23~2026/10/07",
+      "rerun": "非復刻",
+      "name": "玻利西亞的寶石",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/fa7cabb1c69ab05c7d4f793fa8c21c8554ca8ca6d2ac2dc55cc1b86c72b5a5df.jpg",
+        "pool2": "data/images/93ed033e74223360936939073cc22431d1f7ec1374a2cce7c1ed62dacbdf39aa.jpg",
+        "freeCharacter": "data/images/7fb7a7a75539465f8253062ebfbba173456fa65b951d162353268791211d293f.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-恩貝爾[輪盤籌碼]_2024-11-06",
+      "cnStartDate": "2024-11-06",
+      "startDate": "2026/10/07",
+      "endDate": "2026/10/14",
+      "dateText": "2026/10/07~2026/10/14",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n恩貝爾[輪盤籌碼]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/f089111543328fa8f5dab7a9eadc94f4e1dfa08b6c2df492977f2a9ba6cce960.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "冥府的渡船_2024-11-13",
+      "cnStartDate": "2024-11-13",
+      "startDate": "2026/10/14",
+      "endDate": "2026/10/21",
+      "dateText": "2026/10/14~2026/10/21",
+      "rerun": "復刻",
+      "name": "冥府的渡船",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/1bdd647afa069b88cf88e99cb299e6b5432ffcb1d1b3ab5c5b9bdba0d6531cf2.jpg",
+        "pool2": "data/images/5029dff66992cfb2f26b4f08eb3902d66fa5b1a50c100db6602c3670c453df4c.jpg",
+        "freeCharacter": "data/images/2ae5f669c595f926d903706152066a4f1b461bd6e6a504b7e461aab7f72e1347.jpg",
+        "carriage": "data/images/49d25878d203389d847b79b254e2ed32c2c6deb8d9764fec58e6203ea5a9a48f.png"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-德米安[純白誓約]_2024-11-20",
+      "cnStartDate": "2024-11-20",
+      "startDate": "2026/10/21",
+      "endDate": "2026/10/28",
+      "dateText": "2026/10/21~2026/10/28",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n德米安[純白誓約]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/adb9e01f89ee475c7361971b0dd8426535d51253b16d515b7ebaa28aefd69af7.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "特別邀約-可可迪_2024-11-27",
+      "cnStartDate": "2024-11-27",
+      "startDate": "2026/10/21",
+      "endDate": "2026/11/04",
+      "dateText": "2026/10/21~2026/11/04",
+      "rerun": "復刻",
+      "name": "特別邀約\n可可迪",
+      "type": "特別邀約",
+      "images": {
+        "freeCharacter": "data/images/f414a3f895eb0c3458081e98cb7bfea40f1e39ddef71d32d0acafe7e6a6adeb5.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "第一期時光的馬車-（自選池）_2025-01-29",
+      "cnStartDate": "2025-01-29",
+      "startDate": "2026/10/21",
+      "endDate": "2026/11/11",
+      "dateText": "2026/10/21~2026/11/11",
+      "rerun": "不復刻",
+      "name": "第一期時光的馬車\n（自選池）",
+      "type": "時光馬車",
+      "images": {
+        "pool1": "data/images/9a3e148201d75fe36665bdb9d759cd9ae28a3b44384299a3f760fc9f742ffc27.jpg"
+      },
+      "note": "限定角收錄至\n雨夜的特別營業",
+      "link": "https://www.bilibili.com/read/cv40542153/?plat_id=5&share_from=article&share_medium=android&share_plat=android&share_session_id=01de30bd-61e0-4fe8-8ced-a22948f9f8b0&share_source=COPY&share_tag=s_i&timestamp=1761453063&unique_k=pgRCIE6&opus_fallback=1"
+    },
+    {
+      "id": "罪惡山莊的鑰匙_2024-12-04",
+      "cnStartDate": "2024-12-04",
+      "startDate": "2026/10/28",
+      "endDate": "2026/11/11",
+      "dateText": "2026/10/28~2026/11/11",
+      "rerun": "非復刻",
+      "name": "罪惡山莊的鑰匙",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/58ffbfad79387770afe4321373319eb61c7ac2ab3d18f05343f1bf37526b5c21.jpg",
+        "pool2": "data/images/15b2f631b6476cd1ece6f9f91d794ffedd9280317e0298242af68d0fffb06d86.jpg",
+        "freeCharacter": "data/images/200dc8e3c262c693a04cc32a2aa534e5e13ccea7da77b6c7de7b0aa4b19c01c3.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "綺念邂逅-沙菲_2024-12-18",
+      "cnStartDate": "2024-12-18",
+      "startDate": "2026/11/11",
+      "endDate": "2026/11/18",
+      "dateText": "2026/11/11~2026/11/18",
+      "rerun": "非復刻",
+      "name": "綺念邂逅\n沙菲",
+      "type": "綺念邂逅",
+      "images": {
+        "pool1": "data/images/0eddd03805d6255c16a9004c8ca0127aa3ba429f867a80eaf9d31bff0b605734.jpg",
+        "carriage": "data/images/992b3509a766718aa26e72c1782c40c7bdc292639110328412aef0056ae50d70.png"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "風雪中的溫泉鄉_2024-12-25",
+      "cnStartDate": "2024-12-25",
+      "startDate": "2026/11/11",
+      "endDate": "2026/11/18",
+      "dateText": "2026/11/11~2026/11/18",
+      "rerun": "復刻",
+      "name": "風雪中的溫泉鄉",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/442b13d92292e5d9ef851ac37076f0575722cca46ca5bff8bee16a59d2d3b46c.jpg",
+        "pool2": "data/images/f34d793f7bf812e7254e80fba93d35d91215baa1b548f1a52426201a768539c6.jpg",
+        "freeCharacter": "data/images/e7bca423523f2591aa826ccfeb5081ee4a367e63b4be0588190a4e90b8bf1200.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-雪柾[冰雪白影]_2025-01-01",
+      "cnStartDate": "2025-01-01",
+      "startDate": "2026/11/18",
+      "endDate": "2026/11/25",
+      "dateText": "2026/11/18~2026/11/25",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n雪柾[冰雪白影]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/c62106e4f30e01f6213638df6a15c5df0c650e545bd28368005ae6e5b22ae7c1.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "冬日的花車大遊行_2025-01-15",
+      "cnStartDate": "2025-01-15",
+      "startDate": "2026/11/25",
+      "endDate": "2026/12/02",
+      "dateText": "2026/11/25~2026/12/02",
+      "rerun": "復刻",
+      "name": "冬日的花車大遊行",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/b09b1cd88bb16829e6c1b7426ac97b9214f75c3392e8d65efc081f86e6515cc3.jpg",
+        "pool2": "data/images/8c339a5c4f2c89add8573d9cff30e1d430b8344b226915b040ca6dc9ebb2e792.jpg",
+        "freeCharacter": "data/images/d0ff357d54a785f0fb90caa3a0dc99f712eab61a845d7772a754b876987bbc50.jpg",
+        "carriage": "data/images/f8cb517b757daa1b1e048c5fb13347009fe99add05071df05ed0d989c9c8768a.png"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "特別邀約-格倫亞_2025-01-22",
+      "cnStartDate": "2025-01-22",
+      "startDate": "2026/11/25",
+      "endDate": "2026/12/09",
+      "dateText": "2026/11/25~2026/12/09",
+      "rerun": "非復刻",
+      "name": "特別邀約\n格倫亞",
+      "type": "特別邀約",
+      "images": {
+        "freeCharacter": "data/images/ba08ba404d437b3cc889c1230232821b4b0dfdb4b21d1deddaafbf7613ec2e1a.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "綺念邂逅-奇琪蒂_2025-01-22",
+      "cnStartDate": "2025-01-22",
+      "startDate": "2026/11/25",
+      "endDate": "2026/12/02",
+      "dateText": "2026/11/25~2026/12/02",
+      "rerun": "非復刻",
+      "name": "綺念邂逅\n奇琪蒂",
+      "type": "綺念邂逅",
+      "images": {
+        "pool1": "data/images/f71128d725a1663c6b3e9ba4f811bb1aa257e261b7752c36180c88155495c2af.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-瑟琉[青緲仙逸]_2025-01-29",
+      "cnStartDate": "2025-01-29",
+      "startDate": "2026/12/02",
+      "endDate": "2026/12/09",
+      "dateText": "2026/12/02~2026/12/09",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n瑟琉[青緲仙逸]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/742744e818285a441c8a181c60d67ba782b499afef7162e8455a86357e44b904.jpg",
+        "carriage": "data/images/5b15430ca34c337ce437c7ad5f502ac88301ef7d6179f92ec60a92fd81625735.png"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "成為偶像_2025-02-05",
+      "cnStartDate": "2025-02-05",
+      "startDate": "2026/12/09",
+      "endDate": "2026/12/23",
+      "dateText": "2026/12/09~2026/12/23",
+      "rerun": "非復刻",
+      "name": "成為偶像",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/c6861deb9c5537156054b7b5c4e7660828d2c7005376010f9b1322d0985eab24.jpg",
+        "pool2": "data/images/14ad37cae34327bd2c161c5d4ca2f01fb1f5b7d76476331c40de62e57247557b.jpg",
+        "freeCharacter": "data/images/3e47e63b91e8e8c090c83ee04d855f228e39ecd0bf2e57f67fc3cda94861f9c1.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "綺念邂逅-維恩_2025-02-19",
+      "cnStartDate": "2025-02-19",
+      "startDate": "2026/12/23",
+      "endDate": "2026/12/30",
+      "dateText": "2026/12/23~2026/12/30",
+      "rerun": "非復刻",
+      "name": "綺念邂逅\n維恩",
+      "type": "綺念邂逅",
+      "images": {
+        "pool1": "data/images/bb0b2de0b5965f65258c76df17925d41df97b8f7bfbb64353c69a78e1ea509ab.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-以剎[風雪散時]_2025-02-26",
+      "cnStartDate": "2025-02-26",
+      "startDate": "2026/12/23",
+      "endDate": "2026/12/30",
+      "dateText": "2026/12/23~2026/12/30",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n以剎[風雪散時]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/47d4ac00dcc0795f16ccaeaeefec6bbec71abf6a45c5c69fd9722d785cfcfcfc.jpg",
+        "carriage": "data/images/ce6a1b63c0883dc125e6396013e4d6eb417214f5f3e34501f08d30a5032cbe5a.png"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "權杖的棺匣_2025-03-05",
+      "cnStartDate": "2025-03-05",
+      "startDate": "2026/12/30",
+      "endDate": "2027/01/06",
+      "dateText": "2026/12/30~2027/01/06",
+      "rerun": "復刻",
+      "name": "權杖的棺匣",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/de63fec340f15b455613e2c3719184031379fb8eff92cb225a0a4dffef3bfe51.jpg",
+        "freeCharacter": "data/images/c2ede9516132634d8b837c689b70f5b436afe0abad9427b6c33045f5f37c5181.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "綺念邂逅-路亞_2025-03-12",
+      "cnStartDate": "2025-03-12",
+      "startDate": "2027/01/06",
+      "endDate": "2027/01/13",
+      "dateText": "2027/01/06~2027/01/13",
+      "rerun": "非復刻",
+      "name": "綺念邂逅\n路亞",
+      "type": "綺念邂逅",
+      "images": {
+        "pool1": "data/images/1b73e22d3ef7b72638f8edbf8fea4dc7fb0c7afdceda80d9ae40dacd750e2b7f.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "夜鶯邀約-暗夜的心跳迷夢_2025-03-19",
+      "cnStartDate": "2025-03-19",
+      "startDate": "2027/01/06",
+      "endDate": "2027/01/20",
+      "dateText": "2027/01/06~2027/01/20",
+      "rerun": "非復刻",
+      "name": "夜鶯邀約\n暗夜的心跳迷夢",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/7afa4650c98e7f499251fab6d242091f8cd7293a6fc7d6eab9d6323d8e74b9a2.jpg",
+        "pool2": "data/images/a05ae31a76e33c6b6f8acfcee5167aa6df4079b7c504c8c7197cd979e77bcef4.jpg",
+        "freeCharacter": "data/images/9abc90cf0c6a4df096eb8dd8247fcbd16c3baa52566eaebd8149bcd3f4c52169.jpg",
+        "carriage": "data/images/73630111a3bbe7db9d9e6f6d2e3ea1794ffd652bc748fb10d2d0ba145e900a86.png"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "特別邀約-京彥_2025-04-02",
+      "cnStartDate": "2025-04-02",
+      "startDate": "2027/01/20",
+      "endDate": "2027/02/03",
+      "dateText": "2027/01/20~2027/02/03",
+      "rerun": "復刻",
+      "name": "特別邀約\n京彥",
+      "type": "特別邀約",
+      "images": {
+        "freeCharacter": "data/images/d57f2f2195bc84053ffbf0b5862d0d0d8111cb5b8ce2d51acc38b4ce9cdc3176.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-米迦[暗羽之刻]_2025-04-09",
+      "cnStartDate": "2025-04-09",
+      "startDate": "2027/01/20",
+      "endDate": "2027/01/27",
+      "dateText": "2027/01/20~2027/01/27",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n米迦[暗羽之刻]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/6fb9e488bca58cefe03b629591902bf9af2a54fdfb745774d0b1af55fc03fbec.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "青草牧場_2025-04-16",
+      "cnStartDate": "2025-04-16",
+      "startDate": "2027/01/27",
+      "endDate": "2027/02/03",
+      "dateText": "2027/01/27~2027/02/03",
+      "rerun": "復刻",
+      "name": "青草牧場",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/8e764be8dc80df79d7159690da029656f5fa28dc18e3da604b253b72f59bbbbf.jpg",
+        "pool2": "data/images/90400355a98b13d2f7aac45c245e8e28a43a3076cd8f5da74c1f3d64d237478b.jpg",
+        "freeCharacter": "data/images/20b45eca697749d7e82c36a1c13e99d0bc197fd3b92c8dd97b37f24e6c880abb.jpg",
+        "carriage": "data/images/83d40f113109162428abe832635e4430c172d83d53633e97b8c87198c4a40ce9.png"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "童話世界的冒險_2025-04-30",
+      "cnStartDate": "2025-04-30",
+      "startDate": "2027/02/03",
+      "endDate": "2027/02/17",
+      "dateText": "2027/02/03~2027/02/17",
+      "rerun": "非復刻",
+      "name": "童話世界的冒險",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/f689ec8ef01d2934f40e7b9f256b82b759dbc30bb81fa186e645b3013230f152.jpg",
+        "pool2": "data/images/038a57b1c25c69e6ab9e9f060d0d54765571f3768c39164480a748ffa7cb178c.jpg",
+        "freeCharacter": "data/images/373391c77ff26762e9ae20ac52bb02230d2b19d565e44b1e6c7092d6395cd0c9.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-洛蜜歐[暮夜沉醉]_2025-05-14",
+      "cnStartDate": "2025-05-14",
+      "startDate": "2027/02/17",
+      "endDate": "2027/02/24",
+      "dateText": "2027/02/17~2027/02/24",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n洛蜜歐[暮夜沉醉]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/cc63b4278cdfe655596151c9d9a8b3bd316d905a00107e8cffcc57021abf7e1b.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "夜鶯邀約-月夜的微醺夢鄉_2025-05-21",
+      "cnStartDate": "2025-05-21",
+      "startDate": "2027/02/24",
+      "endDate": "2027/03/03",
+      "dateText": "2027/02/24~2027/03/03",
+      "rerun": "復刻",
+      "name": "夜鶯邀約\n月夜的微醺夢鄉",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/a05aad9278f4bb27179a288c0c31972501b1b0580d2ddd180c0c1987f24affb4.jpg",
+        "pool2": "data/images/c5ce731b83deec20d720151eae82b534cf4c49527483e2c0c40e054adae88175.jpg",
+        "freeCharacter": "data/images/40a7209115a9ae4908ba5dc435341bfc88276502353159f22db72e61c0f5f779.jpg",
+        "carriage": "data/images/7656a502b5bdcef5bf963d36e49310ba6648b9102a7820a452efcbb8ee33122a.png"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-伊斯雷爾[湛藍誓約]_2025-05-28",
+      "cnStartDate": "2025-05-28",
+      "startDate": "2027/03/03",
+      "endDate": "2027/03/10",
+      "dateText": "2027/03/03~2027/03/10",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n伊斯雷爾[湛藍誓約]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/17bb6eabe930bb71191c035208cb8df68bca1a1a6ed5aa1304506ce00719caaa.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "綺念邂逅-赫蘿_2025-06-04",
+      "cnStartDate": "2025-06-04",
+      "startDate": "2027/03/10",
+      "endDate": "2027/03/17",
+      "dateText": "2027/03/10~2027/03/17",
+      "rerun": "非復刻",
+      "name": "綺念邂逅\n赫蘿",
+      "type": "綺念邂逅",
+      "images": {
+        "pool1": "data/images/d0cdd883c7767ba3094116f869916358625df5083226537a0605c0c451420bbb.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "學院的騎士守則_2025-06-11",
+      "cnStartDate": "2025-06-11",
+      "startDate": "2027/03/10",
+      "endDate": "2027/03/24",
+      "dateText": "2027/03/10~2027/03/24",
+      "rerun": "非復刻",
+      "name": "學院的騎士守則",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/3f3058516416aa927b3c8c1433939344224b837f87e17779200229d30cf6e640.jpg",
+        "pool2": "data/images/7deffc1f3bf0e7432db4c9733c6fb60003b6a0ac6e934839b8fedd9f0ef8b604.jpg",
+        "freeCharacter": "data/images/62f2709539a5de3abed9602bf9e32c44fbed509c053a423ea6009f93306fc73a.jpg",
+        "carriage": "data/images/39872193390fedf141b905d0c4820f47241a8ac41c067bc437e771ad3672280e.png"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-繆爾夏[琥珀誓約]_2025-06-25",
+      "cnStartDate": "2025-06-25",
+      "startDate": "2027/03/24",
+      "endDate": "2027/03/31",
+      "dateText": "2027/03/24~2027/03/31",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n繆爾夏[琥珀誓約]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/9b235332fbc14936e8c719e82a8d571bfbf6021bc4511ff2ee9f76113e288b4d.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "滿月的鬼謠_2025-07-02",
+      "cnStartDate": "2025-07-02",
+      "startDate": "2027/03/31",
+      "endDate": "2027/04/07",
+      "dateText": "2027/03/31~2027/04/07",
+      "rerun": "復刻",
+      "name": "滿月的鬼謠",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/b8b24ea67b73da31fdff4168a12ce03e0bdceb91792113da56847953f99360ba.jpg",
+        "freeCharacter": "data/images/0b50b36ecc1d0d9aa46c93a6fbc86eee8bdce4ac5c070b5e0cb7aa3e72ef0ec1.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-雪柾[微醺失溫]_2025-07-09",
+      "cnStartDate": "2025-07-09",
+      "startDate": "2027/04/07",
+      "endDate": "2027/04/14",
+      "dateText": "2027/04/07~2027/04/14",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n雪柾[微醺失溫]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/d7f1280083c0f3a53186dce9bbcfc8aedbf4701b56f2b9f4264a623fb9f2bac7.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "冰封的絕境_2025-07-16",
+      "cnStartDate": "2025-07-16",
+      "startDate": "2027/04/14",
+      "endDate": "2027/04/28",
+      "dateText": "2027/04/14~2027/04/28",
+      "rerun": "不復刻",
+      "name": "冰封的絕境",
+      "type": "主線劇情",
+      "images": {
+        "pool1": "data/images/eba3b3bdaa5f6cb02c908682a407b4353371716791b384becb8bb9115d39e04a.jpg",
+        "freeCharacter": "data/images/298e1785fed77f4a26802eeab92946fc35a5186d5488428d7460b2d74c07989f.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-萊米爾[冰鑽星芒]_2025-07-23",
+      "cnStartDate": "2025-07-23",
+      "startDate": "2027/04/21",
+      "endDate": "2027/04/28",
+      "dateText": "2027/04/21~2027/04/28",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n萊米爾[冰鑽星芒]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/0bfefc397f041ad9327e80020a19a7db854b5f86c91d4d05c3c9970e8cbcf003.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "第二期時光的馬車-（自選池）_2025-07-30",
+      "cnStartDate": "2025-07-30",
+      "startDate": "2027/04/28",
+      "endDate": "2027/05/19",
+      "dateText": "2027/04/28~2027/05/19",
+      "rerun": "不復刻",
+      "name": "第二期時光的馬車\n（自選池）",
+      "type": "時光馬車",
+      "images": {
+        "pool1": "data/images/b280d0ce24d18acdaab4dd065440e7cfd56b6b373dcd11305d34a5ff0d9a8d7b.jpg"
+      },
+      "note": "限定角收錄至\n月夜的微醺夢鄉",
+      "link": "https://www.bilibili.com/opus/1094933194819502088?plat_id=186&share_from=dynamic&share_medium=android&share_plat=android&share_session_id=cd9e23c8-c9a0-423d-bee9-1c86f1873692&share_source=COPY&share_tag=s_i&spmid=dt.opus-detail.0.0&timestamp=1761454455&unique_k=V6K7PX8"
+    },
+    {
+      "id": "病房的心電詭波_2025-08-06",
+      "cnStartDate": "2025-08-06",
+      "startDate": "2027/04/28",
+      "endDate": "2027/05/12",
+      "dateText": "2027/04/28~2027/05/12",
+      "rerun": "非復刻",
+      "name": "病房的心電詭波",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/57820e058efbfa42314ea3a068e25c320096cde5d471173247ed29b40e4bdef3.jpg",
+        "pool2": "data/images/0af76ae22582e1e99b95a22265fae7f43ff548c6bd70ef65d8718202c068714c.jpg",
+        "freeCharacter": "data/images/029b79f11bda617109319a47a69126e2243a0486c5f30032da0bdf7c8f62f4f6.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-路亞[夜刑侍從]_2025-08-20",
+      "cnStartDate": "2025-08-20",
+      "startDate": "2027/05/12",
+      "endDate": "2027/05/19",
+      "dateText": "2027/05/12~2027/05/19",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n路亞[夜刑侍從]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/d635d2eef9b93233c1afcbb6aa3222899fa3227af31b26f59d4b4eb13ea47e0f.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "學院的試卷風暴_2025-08-27",
+      "cnStartDate": "2025-08-27",
+      "startDate": "2027/05/19",
+      "endDate": "2027/05/26",
+      "dateText": "2027/05/19~2027/05/26",
+      "rerun": "復刻",
+      "name": "學院的試卷風暴",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/f645680acfe6f94ff571232a9f7435dd4167ecc5c5358c39d75e422dd4449bb6.jpg",
+        "pool2": "data/images/d88ef85feaa91b9dcd3f39e086d4a0d2a4f9c706a88d90edab6d36ddbb87c008.jpg",
+        "freeCharacter": "data/images/9ff5cd5a05986a9655677f2501d6936aab1152c7eebe01d9c0a4c634b2c0c98f.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-德米安[眠雪之諾]_2025-09-03",
+      "cnStartDate": "2025-09-03",
+      "startDate": "2027/05/26",
+      "endDate": "2027/06/02",
+      "dateText": "2027/05/26~2027/06/02",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n德米安[眠雪之諾]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/c9fb304083bf4da5db3f149b3ddff36b3b775549679bc62361456535542f4ed5.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "綺念邂逅-埃彌克_2025-09-10",
+      "cnStartDate": "2025-09-10",
+      "startDate": "2027/06/02",
+      "endDate": "2027/06/09",
+      "dateText": "2027/06/02~2027/06/09",
+      "rerun": "非復刻",
+      "name": "綺念邂逅\n埃彌克",
+      "type": "綺念邂逅",
+      "images": {
+        "pool1": "data/images/284c032dc86e98f1ac378dd05037838e11fe8db26bca182b3b9cf36966b9f2f5.jpg"
+      },
+      "note": "同步舉行",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-雷塞爾[秩序之初]_2025-09-10",
+      "cnStartDate": "2025-09-10",
+      "startDate": "2027/06/02",
+      "endDate": "2027/06/09",
+      "dateText": "2027/06/02~2027/06/09",
+      "rerun": "復刻",
+      "name": "專屬時刻\n雷塞爾[秩序之初]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/395baaa8494594d7ef87fbed943cb5da63e557b98e00a17d6a33461795c3452d.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "綠洲的金砂旋律_2025-09-17",
+      "cnStartDate": "2025-09-17",
+      "startDate": "2027/06/09",
+      "endDate": "2027/06/23",
+      "dateText": "2027/06/09~2027/06/23",
+      "rerun": "非復刻",
+      "name": "綠洲的金砂旋律",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/52dde32f81a991fd0a30540d3b7e38ed756dda30bb56a23fa524d541567e04bd.jpg",
+        "pool2": "data/images/f46835ea4ff214528af1d938def17089bcb143e9ae74babbe009abe436a6e201.jpg",
+        "freeCharacter": "data/images/d84e12281d4a15a9d67c4e12de6433739b9db460123248e965c19b969e8f4023.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-埃彌克[花束序曲]_2025-10-01",
+      "cnStartDate": "2025-10-01",
+      "startDate": "2027/06/23",
+      "endDate": "2027/06/30",
+      "dateText": "2027/06/23~2027/06/30",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n埃彌克[花束序曲]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/b19b906063db45dbdc4d629d6d9da324e816d7fa30c2e12afa545878de13525e.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "驚奇！-熱帶海島與竊竊私語_2025-10-08",
+      "cnStartDate": "2025-10-08",
+      "startDate": "2027/06/30",
+      "endDate": "2027/07/07",
+      "dateText": "2027/06/30~2027/07/07",
+      "rerun": "復刻",
+      "name": "驚奇！\n熱帶海島與竊竊私語",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/5e11fc3a47146dfaef5d655ee2537efb3c1e044f9a974f872f814f38b30514af.jpg",
+        "pool2": "data/images/dfa113c283a63f43f6623fa7e621824b922c941cc1ca9f5f087d7946eae0c322.jpg",
+        "freeCharacter": "data/images/637c108a9308d09a0870cd4db7d26f849bc17d6631a82ede28f04ced6fc5e604.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-伽利爾亞[鳶紫誓約]_2025-10-15",
+      "cnStartDate": "2025-10-15",
+      "startDate": "2027/07/07",
+      "endDate": "2027/07/14",
+      "dateText": "2027/07/07~2027/07/14",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n伽利爾亞[鳶紫誓約]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/0afe8058f201c6c4ffea6309aee12d53d87b8fd5867c79e4050e8a7d5211e24e.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-沙菲[夏夜燈光]_2025-10-22",
+      "cnStartDate": "2025-10-22",
+      "startDate": "2027/07/14",
+      "endDate": "2027/07/21",
+      "dateText": "2027/07/14~2027/07/21",
+      "rerun": "復刻",
+      "name": "專屬時刻\n沙菲[夏夜燈光]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/deb1bd79b9970c6a90fc3fde3fe65ab0694e724cbfc8dec1ef0aa92d76478f1e.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "航海鐘的迴響_2025-10-29",
+      "cnStartDate": "2025-10-29",
+      "startDate": "2027/07/21",
+      "endDate": "2027/08/04",
+      "dateText": "2027/07/21~2027/08/04",
+      "rerun": "非復刻",
+      "name": "航海鐘的迴響",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/0a794c234ffcdf02458986570f23ce34223fadcab3330e4a6b366633c95ab914.jpg",
+        "pool2": "data/images/43c93b6f6c4829e95b616d7ec9cffeb95b8ea09e8d4c3e6c747664c969c24a9e.jpg",
+        "freeCharacter": "data/images/7f25af46ac3e942e50f32d62cf2c4da0bd33e6f8dee7ba17bef0c317cc78b379.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-瑟琉[沁綠誓約]_2025-11-12",
+      "cnStartDate": "2025-11-12",
+      "startDate": "2027/08/04",
+      "endDate": "2027/08/11",
+      "dateText": "2027/08/04~2027/08/11",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n瑟琉[沁綠誓約]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/3e8ae2c01d43c732b2723d26fa7f13f87a1bb276b008999ba7eaae069087dfad.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "夜鶯邀約-幻夜的熱砂盛宴_2025-11-19",
+      "cnStartDate": "2025-11-19",
+      "startDate": "2027/08/11",
+      "endDate": "2027/08/18",
+      "dateText": "2027/08/11~2027/08/18",
+      "rerun": "復刻",
+      "name": "夜鶯邀約\n幻夜的熱砂盛宴",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/782372ad77f2e3d69800966c1e6be9fdee0eced8ca3bd2ed67e92528fa677308.jpg",
+        "pool2": "data/images/32e7cce073af3c39dae6ebc46a10bfda578d0fb28d912da48f2fcb8c311555ae.jpg",
+        "freeCharacter": "data/images/ae78134a230e738901db9005b709f827104729151fc2eb0405ee426249fff74d.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-默狄厄[暗魑封印]_2025-11-26",
+      "cnStartDate": "2025-11-26",
+      "startDate": "2027/08/18",
+      "endDate": "2027/08/25",
+      "dateText": "2027/08/18~2027/08/25",
+      "rerun": "復刻",
+      "name": "專屬時刻\n默狄厄[暗魑封印]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/327be886ce9ee0d60fd1fcddf7a44f72076b60956c18847da384d3d5e9820b8b.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "猩紅劇場的鬼魅_2025-12-03",
+      "cnStartDate": "2025-12-03",
+      "startDate": "2027/08/25",
+      "endDate": "2027/09/08",
+      "dateText": "2027/08/25~2027/09/08",
+      "rerun": "非復刻",
+      "name": "猩紅劇場的鬼魅",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/9d71808a756613faebff8936b9d6a5553f8993c2b52d4a8eb3ebcd580634dce7.jpg",
+        "pool2": "data/images/2fe92461abd0c3dcf179304ec7b0df9ae367b2f5c7f0ab68317f4c17dec1001a.jpg",
+        "freeCharacter": "data/images/95fd2b5e388e7a00e1773dc52bcaa8da9904e7fa6c62a3b544f33f2bf3a3e8fa.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-奇琪蒂[午夜戲謔]_2025-12-17",
+      "cnStartDate": "2025-12-17",
+      "startDate": "2027/09/08",
+      "endDate": "2027/09/15",
+      "dateText": "2027/09/08~2027/09/15",
+      "rerun": "復刻",
+      "name": "專屬時刻\n奇琪蒂[午夜戲謔]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/ef67082cf6d6becd1de2ee7b4ca83d174b5941e16e592ffe4b15af43ba456a44.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "玻利西亞的寶石_2025-12-24",
+      "cnStartDate": "2025-12-24",
+      "startDate": "2027/09/15",
+      "endDate": "2027/09/22",
+      "dateText": "2027/09/15~2027/09/22",
+      "rerun": "復刻",
+      "name": "玻利西亞的寶石",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/fa7cabb1c69ab05c7d4f793fa8c21c8554ca8ca6d2ac2dc55cc1b86c72b5a5df.jpg",
+        "pool2": "data/images/93ed033e74223360936939073cc22431d1f7ec1374a2cce7c1ed62dacbdf39aa.jpg",
+        "freeCharacter": "data/images/7fb7a7a75539465f8253062ebfbba173456fa65b951d162353268791211d293f.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-伊斯雷爾[煙花夜遊]_2025-12-31",
+      "cnStartDate": "2025-12-31",
+      "startDate": "2027/09/22",
+      "endDate": "2027/09/29",
+      "dateText": "2027/09/22~2027/09/29",
+      "rerun": "復刻",
+      "name": "專屬時刻\n伊斯雷爾[煙花夜遊]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/f9065252ed8f3b6978bf88d2b11f687a0d06dff6acba3c4684b81ec1c81be673.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "霧色中的暖楓泉_2026-01-07",
+      "cnStartDate": "2026-01-07",
+      "startDate": "2027/09/29",
+      "endDate": "2027/10/13",
+      "dateText": "2027/09/29~2027/10/13",
+      "rerun": "非復刻",
+      "name": "霧色中的暖楓泉",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/f00502fbf28d2e9c2c616080212e49f587553bc42288f0db31419b5603e0b928.jpg",
+        "pool2": "data/images/eab74b9b236b3ab572ecd1557c1310bccea612fa7930481032bba7cff13a7191.jpg",
+        "freeCharacter": "data/images/3233895806aee78dc7dd368ad1a1cb5eb5eef3444373088cf45f6472f5209c75.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-修伊[碧浪海岸]_2026-01-21",
+      "cnStartDate": "2026-01-21",
+      "startDate": "2027/10/13",
+      "endDate": "2027/10/20",
+      "dateText": "2027/10/13~2027/10/20",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n修伊[碧浪海岸]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/54b47fe8e7c72eaccb569a7269fd73a87ad3eb167a692d451b572dbda87d8bdb.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "罪惡山莊的鑰匙_2026-01-28",
+      "cnStartDate": "2026-01-28",
+      "startDate": "2027/10/20",
+      "endDate": "2027/10/27",
+      "dateText": "2027/10/20~2027/10/27",
+      "rerun": "復刻",
+      "name": "罪惡山莊的鑰匙",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/58ffbfad79387770afe4321373319eb61c7ac2ab3d18f05343f1bf37526b5c21.jpg",
+        "pool2": "data/images/15b2f631b6476cd1ece6f9f91d794ffedd9280317e0298242af68d0fffb06d86.jpg",
+        "pool3": "data/images/9551d38a767f6616a47f183e49adebf6a61f46255cf70a7ab2d70a3ee100762f.png",
+        "freeCharacter": "data/images/200dc8e3c262c693a04cc32a2aa534e5e13ccea7da77b6c7de7b0aa4b19c01c3.jpg"
+      },
+      "note": "新增常駐UR",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-獠夜[妖魎驚魂]_2026-02-04",
+      "cnStartDate": "2026-02-04",
+      "startDate": "2027/10/27",
+      "endDate": "2027/11/03",
+      "dateText": "2027/10/27~2027/11/03",
+      "rerun": "復刻",
+      "name": "專屬時刻\n獠夜[妖魎驚魂]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/b3c7698a5524f3834b2bb5a842afb0630e48fb288e65ee2a56560aaef049ecce.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "第三期時光的馬車-（自選池）_2026-02-04",
+      "cnStartDate": "2026-02-04",
+      "startDate": "2027/11/03",
+      "endDate": "2027/11/24",
+      "dateText": "2027/11/03~2027/11/24",
+      "rerun": "不復刻",
+      "name": "第三期時光的馬車\n（自選池）",
+      "type": "時光馬車",
+      "images": {
+        "pool1": "data/images/3b3bbdc0ca2f7216f6aeaf8df934116f380c308e5c658bca82c5fdf84e5d4533.jpg"
+      },
+      "note": "限定角收錄至\n玻利西亞的寶石",
+      "link": "https://www.bilibili.com/opus/1164743593225617415?spm_id_from=333.1387.0.0"
+    },
+    {
+      "id": "月蝕的血影聖餐_2026-02-11",
+      "cnStartDate": "2026-02-11",
+      "startDate": "2027/11/03",
+      "endDate": "2027/11/17",
+      "dateText": "2027/11/03~2027/11/17",
+      "rerun": "非復刻",
+      "name": "月蝕的血影聖餐",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/b5bf95bcafd1f713de36fb5706802cd058cc05425c22a07a5a08378999a8074d.jpg",
+        "pool2": "data/images/0533b25304dea029faaa6fa2a6ae58ee19d843459aac9ce0c240555718531633.jpg",
+        "freeCharacter": "data/images/d3e2053746190bf15f89f13dff6363129e86a7fbac5f3e5add53f8725b581523.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-米迦[禁鎖侍奉]_2026-02-25",
+      "cnStartDate": "2026-02-25",
+      "startDate": "2027/11/17",
+      "endDate": "2027/11/24",
+      "dateText": "2027/11/17~2027/11/24",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n米迦[禁鎖侍奉]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/db8656f708602709899602dff234fb8105befd174afa2a6fcdea8045facbdeca.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "成為偶像_2026-03-04",
+      "cnStartDate": "2026-03-04",
+      "startDate": "2027/11/24",
+      "endDate": "2027/12/01",
+      "dateText": "2027/11/24~2027/12/01",
+      "rerun": "復刻",
+      "name": "成為偶像",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/c6861deb9c5537156054b7b5c4e7660828d2c7005376010f9b1322d0985eab24.jpg",
+        "pool2": "data/images/14ad37cae34327bd2c161c5d4ca2f01fb1f5b7d76476331c40de62e57247557b.jpg",
+        "freeCharacter": "data/images/3e47e63b91e8e8c090c83ee04d855f228e39ecd0bf2e57f67fc3cda94861f9c1.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-獠夜[灼紅誓約]_2026-03-11",
+      "cnStartDate": "2026-03-11",
+      "startDate": "2027/12/01",
+      "endDate": "2027/12/08",
+      "dateText": "2027/12/01~2027/12/08",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n獠夜[灼紅誓約]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/3067fee4ed0f1e5acf99f14d034a6189239717c8cb900e6b5a8d0cbbb1d3349e.jpg",
+        "carriage": "data/images/636d24bead882890dd7f8114f1044f0603ae9aa70ace97a3ff68d7dba3ae31ee.png"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-恩貝爾[輪盤籌碼]_2026-03-18",
+      "cnStartDate": "2026-03-18",
+      "startDate": "2027/12/08",
+      "endDate": "2027/12/15",
+      "dateText": "2027/12/08~2027/12/15",
+      "rerun": "復刻",
+      "name": "專屬時刻\n恩貝爾[輪盤籌碼]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/f089111543328fa8f5dab7a9eadc94f4e1dfa08b6c2df492977f2a9ba6cce960.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-德米安[純白誓約]_2026-03-25",
+      "cnStartDate": "2026-03-25",
+      "startDate": "2027/12/15",
+      "endDate": "2027/12/22",
+      "dateText": "2027/12/15~2027/12/22",
+      "rerun": "復刻",
+      "name": "專屬時刻\n德米安[純白誓約]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/88f833a747f5eb078532cc2d05444cf6473b7a4f0eb9e206da1f2cdd54516290.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "失控分貝_2026-04-01",
+      "cnStartDate": "2026-04-01",
+      "startDate": "2027/12/22",
+      "endDate": "2028/01/05",
+      "dateText": "2027/12/22~2028/01/05",
+      "rerun": "非復刻",
+      "name": "失控分貝",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/3e3376b34af705fb5891a6d7981b6617426c06b0fbe209cebb200e9e4f18e1e9.jpg",
+        "pool2": "data/images/1518adfc4b0601d44a1b0af1d64e116e9907654d7b7ae42e96e22ef03e0efdae.jpg",
+        "freeCharacter": "data/images/e14f30522ddfa26119c5bc847cfbf010e60e27e91ab9ef03beb97d2964977afa.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-明影[夜影無刃]_2026-04-15",
+      "cnStartDate": "2026-04-15",
+      "startDate": "2028/01/05",
+      "endDate": "2028/01/12",
+      "dateText": "2028/01/05~2028/01/12",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n明影[夜影無刃]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/22886817eec35dc7c182a4ad6ce7bfba8db2f2cc2905b98dca537f80c4aa7bf0.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "夜鶯邀約-暗夜的心跳迷夢_2026-04-22",
+      "cnStartDate": "2026-04-22",
+      "startDate": "2028/01/12",
+      "endDate": "2028/01/19",
+      "dateText": "2028/01/12~2028/01/19",
+      "rerun": "復刻",
+      "name": "夜鶯邀約\n暗夜的心跳迷夢",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/af802bc7a5efa3217ecd5badbe8ab9a74623bdfb8fef497074003a52ad01729e.jpg",
+        "pool2": "data/images/666fdfba532dbd976051cdfac7d0df2024e3f009742d3892cd69a047b709bea9.jpg",
+        "freeCharacter": "data/images/9abc90cf0c6a4df096eb8dd8247fcbd16c3baa52566eaebd8149bcd3f4c52169.jpg",
+        "carriage": "data/images/6ee9a92b0187e2ba11fcfbabd30b8e24a5b9a1c48c51b8bfb84ae9fdb59d7cb2.png"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-德米安[拂曉兔耳]_2026-04-29",
+      "cnStartDate": "2026-04-29",
+      "startDate": "2028/01/19",
+      "endDate": "2028/01/26",
+      "dateText": "2028/01/19~2028/01/26",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n德米安[拂曉兔耳]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/c5996d7d5fdac25f89b3efe725f18d3bad6f63acce8caefa0c2b076fcd21d75b.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-雪柾[冰雪白影]_2026-05-06",
+      "cnStartDate": "2026-05-06",
+      "startDate": "2028/01/26",
+      "endDate": "2028/02/02",
+      "dateText": "2028/01/26~2028/02/02",
+      "rerun": "復刻",
+      "name": "專屬時刻\n雪柾[冰雪白影]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/8311b23c942d711cff3aabbb929a5abb21398c2bd0ae7e76bbb887ae0d797432.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "萌芽的春日漫遊_2026-05-13",
+      "cnStartDate": "2026-05-13",
+      "startDate": "2028/02/02",
+      "endDate": "2028/02/16",
+      "dateText": "2028/02/02~2028/02/16",
+      "rerun": "非復刻",
+      "name": "萌芽的春日漫遊",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/9ab5085997ea225786674edee81d2905aaa55c9e2edc82d9cc34d35956e4d7b8.jpg",
+        "pool2": "data/images/5fdbf21a2a22b8923448745607eabbea425273edb79296a5498bbcaf8b6dd64d.jpg",
+        "freeCharacter": "data/images/b2e19b599eb51d99f7c4a58459acdcdf4e49cbcfe523834be09cec52f3069c16.jpg",
+        "carriage": "data/images/0a054ccf977392f62b84344f40e65bdf054dcfa6e6e03afb5e6b98fe1077eef6.png"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-瑟琉[青緲仙逸]_2026-05-27",
+      "cnStartDate": "2026-05-27",
+      "startDate": "2028/02/16",
+      "endDate": "2028/02/23",
+      "dateText": "2028/02/16~2028/02/23",
+      "rerun": "復刻",
+      "name": "專屬時刻\n瑟琉[青緲仙逸]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/742744e818285a441c8a181c60d67ba782b499afef7162e8455a86357e44b904.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "童話世界的冒險_2026-06-03",
+      "cnStartDate": "2026-06-03",
+      "startDate": "2028/02/23",
+      "endDate": "2028/03/01",
+      "dateText": "2028/02/23~2028/03/01",
+      "rerun": "復刻",
+      "name": "童話世界的冒險",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/f689ec8ef01d2934f40e7b9f256b82b759dbc30bb81fa186e645b3013230f152.jpg",
+        "pool2": "data/images/038a57b1c25c69e6ab9e9f060d0d54765571f3768c39164480a748ffa7cb178c.jpg",
+        "freeCharacter": "data/images/373391c77ff26762e9ae20ac52bb02230d2b19d565e44b1e6c7092d6395cd0c9.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-奧古丁[虐痛執鞭]_2026-06-10",
+      "cnStartDate": "2026-06-10",
+      "startDate": "2028/03/01",
+      "endDate": "2028/03/08",
+      "dateText": "2028/03/01~2028/03/08",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n奧古丁[虐痛執鞭]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/8e97b23e83bf809009684a19c666496e18a85bc9e8ba166cfd900eb61b537391.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-以剎[風雪散時]_2026-06-17",
+      "cnStartDate": "2026-06-17",
+      "startDate": "2028/03/08",
+      "endDate": "2028/03/15",
+      "dateText": "2028/03/08~2028/03/15",
+      "rerun": "復刻",
+      "name": "專屬時刻\n以剎[風雪散時]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/224e30f395959b0680e5fd95a04f4c703f589ffe3f061131bb01917e796a58e5.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "學院的畢業魔法_2026-06-24",
+      "cnStartDate": "2026-06-24",
+      "startDate": "2028/03/15",
+      "endDate": "2028/03/29",
+      "dateText": "2028/03/15~2028/03/29",
+      "rerun": "非復刻",
+      "name": "學院的畢業魔法",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/8b44bd698f297860a30f39cf6fe999524a8bfb39acfa230fe896db5e54165ac5.jpg",
+        "pool2": "data/images/59bdbaa13c884e538c3f7e41fc0af1c7a90f6b0f5b764a071931f3985e3921e9.jpg",
+        "freeCharacter": "data/images/4bc40f19e3232011107814c4c0cd26f225913f8ccb56c5b970a811247c9bceb5.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-閻秀秀[炸雞魔法]_2026-07-08",
+      "cnStartDate": "2026-07-08",
+      "startDate": "2028/03/29",
+      "endDate": "2028/04/05",
+      "dateText": "2028/03/29~2028/04/05",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n閻秀秀[炸雞魔法]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/5b35c750d21b3b2bddfb38773944cf9b8abf623e6fcae5fdb795e46704c980c3.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "學院的騎士守則_2026-07-15",
+      "cnStartDate": "2026-07-15",
+      "startDate": "2028/04/05",
+      "endDate": "2028/04/12",
+      "dateText": "2028/04/05~2028/04/12",
+      "rerun": "復刻",
+      "name": "學院的騎士守則",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/5bb4174b63ab809afa009263a8d04bf50a567527258c76434725da70db5927bb.jpg",
+        "pool2": "data/images/d3aa16238223d207eedd3210e8b8012ef2da60cc82632e72865fb23f9ad8b0d9.jpg",
+        "freeCharacter": "data/images/62f2709539a5de3abed9602bf9e32c44fbed509c053a423ea6009f93306fc73a.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-瑟琉[霧森兔耳]_2026-07-22",
+      "cnStartDate": "2026-07-22",
+      "startDate": "2028/04/12",
+      "endDate": "2028/04/19",
+      "dateText": "2028/04/12~2028/04/19",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n瑟琉[霧森兔耳]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/a3f9b4a2fb5f5a89a3bf79d3923eb2252875856380ecd784b5bf3fac10a2fcb7.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "第四期時光的馬車-（自選池）_2026-07-29",
+      "cnStartDate": "2026-07-29",
+      "startDate": "2028/04/19",
+      "endDate": "2028/05/10",
+      "dateText": "2028/04/19~2028/05/10",
+      "rerun": "不復刻",
+      "name": "第四期時光的馬車\n（自選池）",
+      "type": "時光馬車",
+      "images": {
+        "pool1": "data/images/1d891c0c3b6e35af5cdb868418fd779fba913c5ef889cded5ad204df82eeaa1e.jpg"
+      },
+      "note": "限定角收錄至\n童話世界的冒險\n首次收錄專屬限定",
+      "link": "https://www.bilibili.com/opus/1229312413602414616?spm_id_from=333.1387.0.0"
+    },
+    {
+      "id": "深淵的無期囚徒_2026-08-05",
+      "cnStartDate": "2026-08-05",
+      "startDate": "2028/04/19",
+      "endDate": "2028/05/03",
+      "dateText": "2028/04/19~2028/05/03",
+      "rerun": "非復刻",
+      "name": "深淵的無期囚徒",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/03a9702acafbd59df1c6926e1c146e9a3ae7fd1e8393da5630d793fb03dcafb0.jpg",
+        "pool2": "data/images/862e2e533a08c6aa3801be74081a851e65584aab6629610a3a7ecb0e3a703bad.jpg",
+        "freeCharacter": "data/images/4692608d120475322198ecfa301ac5afd3af2a5885f3175a69022842f429b3cf.jpg",
+        "carriage": "data/images/3fc86c66765efabf547ee2d66fdcbffe3f280c3c7a324253ec7e83da84cb86b4.png"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-枯霧[惡意禱告]_2026-08-19",
+      "cnStartDate": "2026-08-19",
+      "startDate": "2028/05/03",
+      "endDate": "2028/05/10",
+      "dateText": "2028/05/03~2028/05/10",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n枯霧[惡意禱告]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/ded6ef12af4e053aff316be5b615c721bcd077a17c248972b6fdf8a0bd8b9ca3.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "病房的心電詭波_2026-08-26",
+      "cnStartDate": "2026-08-26",
+      "startDate": "2028/05/10",
+      "endDate": "2028/05/17",
+      "dateText": "2028/05/10~2028/05/17",
+      "rerun": "復刻",
+      "name": "病房的心電詭波",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/85d53f1904f098393ccd0010c82582836475dc4389b4f40bbfc143d5dbb3ae1a.png",
+        "pool2": "data/images/1f2bce1ddfbe7a0a640f1e5644934a63ac5261050801d6afe43107eab60461ba.png",
+        "freeCharacter": "data/images/029b79f11bda617109319a47a69126e2243a0486c5f30032da0bdf7c8f62f4f6.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-獠夜[灼炎兔耳]_2026-09-02",
+      "cnStartDate": "2026-09-02",
+      "startDate": "2028/05/17",
+      "endDate": "2028/05/24",
+      "dateText": "2028/05/17~2028/05/24",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n獠夜[灼炎兔耳]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/cc62c3c5d8aa9b8902d529746a4853de2f22c3f50c5944eb18b3637d36ce2b1e.png"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-米迦[暗羽之刻]_2026-09-09",
+      "cnStartDate": "2026-09-09",
+      "startDate": "2028/05/24",
+      "endDate": "2028/05/31",
+      "dateText": "2028/05/24~2028/05/31",
+      "rerun": "復刻",
+      "name": "專屬時刻\n米迦[暗羽之刻]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/003b2d79e435d27c8d86494e9da941763efe00bbc4a7cbb79fc5c8ee49a5beec.png"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "靈魂的熔爐_2026-09-16",
+      "cnStartDate": "2026-09-16",
+      "startDate": "2028/05/31",
+      "endDate": "2028/06/14",
+      "dateText": "2028/05/31~2028/06/14",
+      "rerun": "不復刻",
+      "name": "靈魂的熔爐",
+      "type": "主線劇情",
+      "images": {
+        "pool1": "data/images/2a7fbb244df4343ae92c961823d7f2ee8f27fc636730f77602af05eb8a1e1684.png",
+        "pool2": "data/images/2baa1568b2df293c77a16b2f7fa9d537411403aa8c40e91290614c6b5bc91ae1.png",
+        "carriage": "data/images/3becfc593150e9ce0511ff21f34ac3fdcef846f50468b935d67bfff960e599cf.png"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-洛蜜歐[暮夜沉醉]_2026-09-23",
+      "cnStartDate": "2026-09-23",
+      "startDate": "2028/06/07",
+      "endDate": "2028/06/14",
+      "dateText": "2028/06/07~2028/06/14",
+      "rerun": "復刻",
+      "name": "專屬時刻\n洛蜜歐[暮夜沉醉]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/cbc5f8ade3ed2862ea66de7f3208b1f2ba70d75116c91d1a288d99acd0097310.png"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-修伊[隱密束縛]_2026-09-30",
+      "cnStartDate": "2026-09-30",
+      "startDate": "2028/06/14",
+      "endDate": "2028/06/21",
+      "dateText": "2028/06/14~2028/06/21",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n修伊[隱密束縛]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/5cd989e258f74bc881c4ca3e2498cf49695d72f2bbb0008c1d49b1ce70166736.png"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "綠洲的金砂旋律_2026-10-07",
+      "cnStartDate": "2026-10-07",
+      "startDate": "2028/06/21",
+      "endDate": "2028/06/28",
+      "dateText": "2028/06/21~2028/06/28",
+      "rerun": "復刻",
+      "name": "綠洲的金砂旋律",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/b8c925be3f0abf21c0d8c81a23e0252154a8830087db0a379d2c8810449940b8.png",
+        "pool2": "data/images/bd16b0268b5e4dec6b989ec9f0fff7507d1407baab080047a0b2c18001f304d7.png",
+        "freeCharacter": "data/images/d84e12281d4a15a9d67c4e12de6433739b9db460123248e965c19b969e8f4023.jpg",
+        "carriage": "data/images/969d6aaffef707776b8d3535245c07b3b031b3d0fd24a0b95f0f0ca0518cdb3b.png"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-吉露安[揚帆啟航]_2026-10-14",
+      "cnStartDate": "2026-10-14",
+      "startDate": "2028/06/28",
+      "endDate": "2028/07/05",
+      "dateText": "2028/06/28~2028/07/05",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n吉露安[揚帆啟航]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/5ae5d485c40e145cfe5b4fd16305c28e714c262775e8464c9274e163f7e604d6.png"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-伊斯雷爾[湛藍誓約]_2026-10-21",
+      "cnStartDate": "2026-10-21",
+      "startDate": "2028/07/05",
+      "endDate": "2028/07/12",
+      "dateText": "2028/07/05~2028/07/12",
+      "rerun": "復刻",
+      "name": "專屬時刻\n伊斯雷爾[湛藍誓約]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/17bb6eabe930bb71191c035208cb8df68bca1a1a6ed5aa1304506ce00719caaa.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "沙海的幻夢奇譚_2026-10-28",
+      "cnStartDate": "2026-10-28",
+      "startDate": "2028/07/12",
+      "endDate": "2028/07/26",
+      "dateText": "2028/07/12~2028/07/26",
+      "rerun": "非復刻",
+      "name": "沙海的幻夢奇譚",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/4f5fe955bee0357e9dfcd15a64e24cc6f4db3012b67592e47693596d014db950.png",
+        "pool2": "data/images/49a9b1a442741c51688de63eabdf43bbf70cb5970c571dd54a66c6dff47b3551.png",
+        "freeCharacter": "data/images/c08830d4f0cd4960d0ed713fdc56c1deb158127fcc53dfdd3fcc150b3c5d4a0a.png"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-奇琪蒂[蝠翼節拍]_2026-11-11",
+      "cnStartDate": "2026-11-11",
+      "startDate": "2028/07/26",
+      "endDate": "2028/08/02",
+      "dateText": "2028/07/26~2028/08/02",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n奇琪蒂[蝠翼節拍]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/2f7721f6ba680be55892bb3951297205da6eab8ad2c35333738e3a5871799f00.png"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "航海鐘的迴響_2026-11-18",
+      "cnStartDate": "2026-11-18",
+      "startDate": "2028/08/02",
+      "endDate": "2028/08/09",
+      "dateText": "2028/08/02~2028/08/09",
+      "rerun": "復刻",
+      "name": "航海鐘的迴響",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/0a794c234ffcdf02458986570f23ce34223fadcab3330e4a6b366633c95ab914.jpg",
+        "pool2": "data/images/43c93b6f6c4829e95b616d7ec9cffeb95b8ea09e8d4c3e6c747664c969c24a9e.jpg",
+        "freeCharacter": "data/images/7f25af46ac3e942e50f32d62cf2c4da0bd33e6f8dee7ba17bef0c317cc78b379.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-伽利爾亞[星辰兔耳]_2026-11-25",
+      "cnStartDate": "2026-11-25",
+      "startDate": "2028/08/09",
+      "endDate": "2028/08/16",
+      "dateText": "2028/08/09~2028/08/16",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n伽利爾亞[星辰兔耳]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/594fcc1116d62dea68b6000ef987ee75dfd943e38bf54349be4fc34f351330fb.png"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-繆爾夏[琥珀誓約]_2026-12-02",
+      "cnStartDate": "2026-12-02",
+      "startDate": "2028/08/16",
+      "endDate": "2028/08/23",
+      "dateText": "2028/08/16~2028/08/23",
+      "rerun": "復刻",
+      "name": "專屬時刻\n繆爾夏[琥珀誓約]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/7906940682bdff464a62d3599f5beca2144bcf17dbc8e4b670063bb626cd9e51.jpg"
+      },
+      "note": "",
+      "link": ""
+    }
+  ]
+}
