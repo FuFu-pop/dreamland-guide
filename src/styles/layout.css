@@ -184,6 +184,23 @@
     letter-spacing: 0.5px;
 }
 
+@media (max-width: 760px) {
+    .page-footer {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        text-align: center;
+        line-height: 1.6;
+    }
+
+    .page-footer span {
+        display: block;
+    }
+
+    .page-footer a {
+        white-space: nowrap;
+    }
+}
 
 
 /* ===== 手機版導覽列 ===== */

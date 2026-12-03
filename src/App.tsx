@@ -1,5 +1,5 @@
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import "./styles/App.css";
 import { navigation } from "./data/navigation";
 import { toolGroups } from "./data/toolGroups";
@@ -30,7 +30,13 @@ export default function App() {
     scrollToTop,
   } = useAppNavigation();
 
-  const [darkMode, setDarkMode] = useState(false);
+  const [darkMode, setDarkMode] = useState(() => {
+    return localStorage.getItem("dreamland-dark-mode") === "true";
+  });
+
+  useEffect(() => {
+    localStorage.setItem("dreamland-dark-mode", String(darkMode));
+  }, [darkMode]);
   const showBackToTop = useBackToTop();
 
   useToolGroupScroll({
@@ -72,7 +78,7 @@ export default function App() {
         </div>
 
         <footer className="page-footer">
-          <span>本站為玩家自發整理，僅交流與查詢遊戲資訊使用。</span>
+          <span>本站僅交流與查詢遊戲資訊使用。</span>
           <span>
             如有侵權疑慮，敬請透過
             <a
