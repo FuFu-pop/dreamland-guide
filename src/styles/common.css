@@ -217,3 +217,24 @@
     max-width: none !important;
     max-height: none !important;
 }
+/* ===== 手機版：統一主要頁面標題的位置 ===== */
+@media (max-width: 760px) {
+    /* 活動中心、工具中心、角色資料的內容起點統一 */
+    .center-page,
+    .tools-page.character-browser-page {
+        padding-top: 12px;
+    }
+
+    /* 標題與圖示固定從同一條頂線開始，不受描述文字行數影響 */
+    .page-header-large {
+        align-items: flex-start;
+    }
+
+    .page-header-large .page-header-text {
+        justify-content: flex-start;
+    }
+
+    .page-header-large .page-header-icon {
+        align-self: flex-start;
+    }
+}
