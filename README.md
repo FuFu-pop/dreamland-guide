@@ -1,76 +1,33 @@
-<<<<<<< HEAD
-# React + TypeScript + Vite
+# 夢樂園資料站
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+一個以《歡迎來到夢樂園》為主題的粉絲向遊戲資料整理網站。
 
-Currently, two official plugins are available:
+## 網站介紹
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+夢樂園資料站旨在整理遊戲相關資訊，並提供方便查閱與使用的資料工具。
 
-## React Compiler
+網站以分類式導覽為主，讓使用者能依照需求快速找到各項資料與功能。
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 主要功能
 
-## Expanding the ESLint configuration
+- **活動資料**：整理遊戲活動相關資訊。
+- **活動排程**：查看活動時間與安排。
+- **計算工具**：提供各類遊戲相關計算與輔助工具。
+- **角色資料**：整理角色資訊及相關數據。
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+*以上功能將隨網站開發逐步完善。*
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 技術架構
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- React
+- TypeScript
+- Vite
+- GitHub Pages
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 網站網址
 
-```
+https://fufu-pop.github.io/dreamland-guide/
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
+本網站為個人製作的非官方資料整理網站，與遊戲官方無關。
