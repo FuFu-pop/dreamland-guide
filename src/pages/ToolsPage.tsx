@@ -68,7 +68,7 @@ export default function ToolsPage({
             <PageHeader
                 icon={<Icon name={icon} />}
                 title="工具中心"
-                description={"提供抽卡資源計算、卡池範圍與遊戲功能查詢等實用工具。"}
+                description={"提供抽卡資源計算、卡池範圍與遊戲功能查詢等小工具。"}
                 size="large"
                 as="h1"
             />

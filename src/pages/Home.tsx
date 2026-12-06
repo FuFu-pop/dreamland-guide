@@ -21,11 +21,6 @@ export default function Home({
       <div className="home-page">
         <section className="welcome-section">
           <div className="welcome-content">
-            <span className="welcome-label">DREAMLAND GUIDE</span>
-
-            <h1>歡迎來到夢樂園資料站</h1>
-
-            <p>整理活動排程、角色資料與小工具。</p>
           </div>
         </section>
 
