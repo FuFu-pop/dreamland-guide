@@ -1,7 +1,7 @@
 {
   "success": true,
-  "updatedAt": "2026-12-06T11:22:48.381Z",
-  "count": 131,
+  "updatedAt": "2027-01-01T18:19:39.709Z",
+  "count": 133,
   "events": [
     {
       "id": "馬戲團魅影_2023-08-16",
@@ -833,6 +833,21 @@
       "link": ""
     },
     {
+      "id": "綺念邂逅-路亞_2025-03-12",
+      "cnStartDate": "2025-03-12",
+      "startDate": "2026/12/30",
+      "endDate": "2027/01/06",
+      "dateText": "2026/12/30~2027/01/06",
+      "rerun": "非復刻",
+      "name": "綺念邂逅\n路亞",
+      "type": "綺念邂逅",
+      "images": {
+        "pool1": "data/images/1b73e22d3ef7b72638f8edbf8fea4dc7fb0c7afdceda80d9ae40dacd750e2b7f.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
       "id": "權杖的棺匣_2025-03-05",
       "cnStartDate": "2025-03-05",
       "startDate": "2026/12/30",
@@ -845,21 +860,6 @@
         "pool1": "data/images/de63fec340f15b455613e2c3719184031379fb8eff92cb225a0a4dffef3bfe51.jpg",
         "freeCharacter": "data/images/c2ede9516132634d8b837c689b70f5b436afe0abad9427b6c33045f5f37c5181.jpg",
         "carriage": "data/images/ce6a1b63c0883dc125e6396013e4d6eb417214f5f3e34501f08d30a5032cbe5a.png"
-      },
-      "note": "",
-      "link": ""
-    },
-    {
-      "id": "綺念邂逅-路亞_2025-03-12",
-      "cnStartDate": "2025-03-12",
-      "startDate": "2027/01/06",
-      "endDate": "2027/01/13",
-      "dateText": "2027/01/06~2027/01/13",
-      "rerun": "非復刻",
-      "name": "綺念邂逅\n路亞",
-      "type": "綺念邂逅",
-      "images": {
-        "pool1": "data/images/1b73e22d3ef7b72638f8edbf8fea4dc7fb0c7afdceda80d9ae40dacd750e2b7f.jpg"
       },
       "note": "",
       "link": ""
@@ -980,6 +980,21 @@
       "link": ""
     },
     {
+      "id": "綺念邂逅-赫蘿_2025-06-04",
+      "cnStartDate": "2025-06-04",
+      "startDate": "2027/03/03",
+      "endDate": "2027/03/10",
+      "dateText": "2027/03/03~2027/03/10",
+      "rerun": "非復刻",
+      "name": "綺念邂逅\n赫蘿",
+      "type": "綺念邂逅",
+      "images": {
+        "pool1": "data/images/d0cdd883c7767ba3094116f869916358625df5083226537a0605c0c451420bbb.jpg"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
       "id": "專屬時刻-伊斯雷爾[湛藍誓約]_2025-05-28",
       "cnStartDate": "2025-05-28",
       "startDate": "2027/03/03",
@@ -991,21 +1006,6 @@
       "images": {
         "pool1": "data/images/17bb6eabe930bb71191c035208cb8df68bca1a1a6ed5aa1304506ce00719caaa.jpg",
         "carriage": "data/images/7656a502b5bdcef5bf963d36e49310ba6648b9102a7820a452efcbb8ee33122a.png"
-      },
-      "note": "",
-      "link": ""
-    },
-    {
-      "id": "綺念邂逅-赫蘿_2025-06-04",
-      "cnStartDate": "2025-06-04",
-      "startDate": "2027/03/10",
-      "endDate": "2027/03/17",
-      "dateText": "2027/03/10~2027/03/17",
-      "rerun": "非復刻",
-      "name": "綺念邂逅\n赫蘿",
-      "type": "綺念邂逅",
-      "images": {
-        "pool1": "data/images/d0cdd883c7767ba3094116f869916358625df5083226537a0605c0c451420bbb.jpg"
       },
       "note": "",
       "link": ""
@@ -2005,7 +2005,8 @@
       "name": "專屬時刻\n伊斯雷爾[湛藍誓約]",
       "type": "專屬時刻",
       "images": {
-        "pool1": "data/images/17bb6eabe930bb71191c035208cb8df68bca1a1a6ed5aa1304506ce00719caaa.jpg"
+        "pool1": "data/images/17bb6eabe930bb71191c035208cb8df68bca1a1a6ed5aa1304506ce00719caaa.jpg",
+        "carriage": "data/images/16f170aae9760b082e6e03a189bc31fd82342ab53ac2acf998bb1793051a8e63.png"
       },
       "note": "",
       "link": ""
@@ -2084,7 +2085,8 @@
       "name": "專屬時刻\n繆爾夏[琥珀誓約]",
       "type": "專屬時刻",
       "images": {
-        "pool1": "data/images/7906940682bdff464a62d3599f5beca2144bcf17dbc8e4b670063bb626cd9e51.jpg"
+        "pool1": "data/images/7906940682bdff464a62d3599f5beca2144bcf17dbc8e4b670063bb626cd9e51.jpg",
+        "carriage": "data/images/bcc3b16b3f160ebd0e1f02e0dd70f54736c251995a3538b2528c7ff7a6ebd7d1.png"
       },
       "note": "",
       "link": ""
@@ -2100,7 +2102,40 @@
       "type": "限時活動",
       "images": {
         "pool1": "data/images/aec658dd3386f4eac70b2efdd41a4de4c1c75600ad4a42398e457186fa0492cc.png",
-        "pool2": "data/images/d9f5629ac117ebf15fc74f9b35c60c91545bb67d1541c94f139a4b9782792243.png"
+        "pool2": "data/images/d9f5629ac117ebf15fc74f9b35c60c91545bb67d1541c94f139a4b9782792243.png",
+        "freeCharacter": "data/images/23b8455161917dc5a77c266332ffb7b6cbb27deecf9c667af97d955129b455ee.png"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "專屬時刻-沙菲[霜庭花信]_2026-12-23",
+      "cnStartDate": "2026-12-23",
+      "startDate": "2028/09/06",
+      "endDate": "2028/09/13",
+      "dateText": "2028/09/06~2028/09/13",
+      "rerun": "非復刻",
+      "name": "專屬時刻\n沙菲[霜庭花信]",
+      "type": "專屬時刻",
+      "images": {
+        "pool1": "data/images/3695bc616c57f7fadb31576c422898c86ef69bc6966214486ec97cb3d681ab61.png"
+      },
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "猩紅劇場的鬼魅_2026-12-30",
+      "cnStartDate": "2026-12-30",
+      "startDate": "2028/09/13",
+      "endDate": "2028/09/20",
+      "dateText": "2028/09/13~2028/09/20",
+      "rerun": "復刻",
+      "name": "猩紅劇場的鬼魅",
+      "type": "限時活動",
+      "images": {
+        "pool1": "data/images/78207ba7fefd545a7e06fb9bd71fedd4a3498db7218abda6ba24b2e7cdcc6de6.jpg",
+        "pool2": "data/images/0f674557aae81607740fc83e4a33a878397bc8808901491e299f4b1617dc0676.jpg",
+        "freeCharacter": "data/images/8e233e829233bb3432330bcd6a00270eb0ddaecf37175029155b4780891591c1.jpg"
       },
       "note": "",
       "link": ""
